@@ -53,7 +53,7 @@ for i in range(5):
     print("Predict:", predictions[i])
     print("Predict Probability:", probabilities[i])
     print()
-
+all_probabilities = model.predict_proba(X_test)[:, 1]
 pred_05 = (all_probabilities >= 0.5).astype(int)
 
 pred_03 = (all_probabilities >= 0.3).astype(int)
